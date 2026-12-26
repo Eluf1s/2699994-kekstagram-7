@@ -1,6 +1,6 @@
 import { renderPictures } from './pictures.js';
 import { debounce } from './utils.js';
-
+//
 const setActiveFilter = (activeButton) => {
   document.querySelectorAll('.img-filters__button').forEach((button) => {
     button.classList.remove('img-filters__button--active');
